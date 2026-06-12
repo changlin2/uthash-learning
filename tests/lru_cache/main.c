@@ -61,7 +61,8 @@ void *consumer(void *arg)
 	printf("\n\n");
 
 	do {
-		memset(key, 0, 64);
+		// memset(key, 0, 64);
+		memset(key, 0, sizeof(key));
 		result = NULL;
 
 		printf("Enter key for lookup: ");
